@@ -553,6 +553,9 @@ export default function ExpenseSplitterApp() {
         </TabsContent>
       </Tabs>
       </div>
+      <footer className="mt-10 text-center text-xs text-davysGray-600 sm:text-sm">
+        V 0.1 by Isabella & Diego Álvarez
+      </footer>
     </div>
   );
 }
